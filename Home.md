@@ -36,4 +36,10 @@ BRANCHING CONCEPTS:
  4.Inorder to merge two branches we use the command git merge branchname
 
 
+PULL REQUEST CONCEPTS:
+1.when we are working on a high level project we wont have access to main branch only boss will have the access to it , so we cant perform normal merge operation , so we have to use pull request in which we wil give the pull request with a message and boss merges that. we have to specify the branch which we have to merge to main branch. 
+2.if 2 or more branches is merged(with same type of content ) with the main branch it leads to conflict so we have to resolve it manually.
+
+
+
 
