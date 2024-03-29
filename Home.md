@@ -14,4 +14,8 @@ e will be moved to git folder(changes made) at last we have to push that from gi
           git commit -m "commit message"
           git push origin branchname(git push origin main)
 for each process we will follow these steps:add>commit>push.
+so far we knew how to make changes and how it reflects from local machine ti github ,now if we create a file in gu=ithub and if we want changes ti be reflected in our local machine we have to use the pull command
+           **Command used**:git pull (all the changes made in github will be reflected in local machine)
+    
+
 
